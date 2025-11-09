@@ -17,6 +17,11 @@ Python low-code framework for building ML & data science web apps
 
 # pypi `streamlit`
 - acquired by [snowflake](https://github.com/davidkhala/data-warehouse/wiki/snowflake) (2022)
-  - deployed to Snowsight as Enterprise usage
+
+## deployment
+To Snowsight for Enterprise
+
+To [Streamlit Community Cloud](https://share.streamlit.io/)
+- a Heroku-like experience
 
 
