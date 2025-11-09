@@ -14,3 +14,9 @@ Python low-code framework for building ML & data science web apps
 ## Limit
 - No container image distribution
 
+
+# pypi `streamlit`
+- acquired by snowflake (2022)
+  - deployed to Snowsight as Enterprise usage
+
+
